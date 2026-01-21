@@ -19,15 +19,9 @@ class CSVParser extends FileParser {
 
   @override
   void parseFile() {
-    final lines = file.readAsLinesSync();
-    for (final line in lines) {
-      final lineElements = _csvConverter
-          .convert(line, fieldDelimiter: fieldDelimiter)
-          .first
-          .map((element) => element.toString())
-          .toList();
-
-      parsedContents.add(lineElements);
-    }
+    final everything = file.readAsStringSync();
+    final allElements = _csvConverter.convert<String>(everything,
+        fieldDelimiter: fieldDelimiter, eol: "\n", shouldParseNumbers: false);
+    parsedContents = allElements;
   }
 }

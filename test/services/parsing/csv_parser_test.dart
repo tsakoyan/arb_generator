@@ -48,6 +48,24 @@ void main() {
         '{weatherType, select, sunny{Woohoo} cloudy{Meh} rainy{Weeh} other{Other}}',
         '{weatherType, select, sunny{Prima} cloudy{In Ordnung} rainy{Mist} other{Other}}'
       ],
+      [
+        'playtimeInMinutes',
+        '{playtimeInMinutes} min',
+        '{playtimeInMinutes} דקות',
+        '{playtimeInMinutes} min'
+      ],
+      [
+        'program_skills_picker_info',
+        'Select the skills to be practiced in the program. Target levels for each skill are automatically set according to the child\’s age or you can set the target level manually.\n',
+        'בחרו וערכו את המיומנויות שיתורגלו במסגרת התוכנית. רמת היעד עבור כל מיומנות נקבעת אוטומטית בהתאם לגיל הילד/ה, באפשרותכם לערוך את המיומנויות ורמות היעד לפי הצורך.',
+        ''
+      ],
+      [
+        'new_lines_in_text',
+        'what are you\ntalking about',
+        'this\nshould\nappear\n with\n newlines',
+        'not this'
+      ]
     ]);
   });
 }
